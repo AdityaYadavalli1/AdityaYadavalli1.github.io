@@ -6,7 +6,7 @@ subtitle: Ph.D. Student at UC San Diego
 
 profile:
   align: right
-  image: Aditya-profile-picture-2027.png
+  image: Aditya-profile-picture-cropped-2027.png
   image_cicular: false # crops the image to make it circular
   address:
     # <p> PhD Applicant for Fall '24 </p>
