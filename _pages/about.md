@@ -6,7 +6,7 @@ subtitle: Ph.D. Student at UC San Diego
 
 profile:
   align: right
-  image: IMG_6620.JPG
+  image: Aditya-profile-picture-2027.png
   image_cicular: false # crops the image to make it circular
   address:
     # <p> PhD Applicant for Fall '24 </p>
@@ -18,7 +18,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
 ---
 
-I am a Ph.D. student in the LeM🍋N Lab at UC San Diego, where I am advised by [Prof. Alex Warstadt](http://alexwarstadt.github.io). Here, I work on creating spoken language models (SLMs) that can be used to study how information is conveyed through lexical (textual) and non-lexical (speech) streams of human communication. 
+I am a Ph.D. student in the LeM🍋N Lab at UC San Diego, where I am advised by [Prof. Alex Warstadt](http://alexwarstadt.github.io). Here, I build language models to study how lexical and non-lexical signals interact in multimodal communication.
 
 <!-- I am a Speech/NLP Engineer at Karya. Here, I work on data processing pipelines, quality estimation of crowdsourced datasets, and building assistive tools for crowdsource workers. -->
 
